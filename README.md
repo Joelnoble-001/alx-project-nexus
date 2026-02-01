@@ -1,70 +1,83 @@
-# 📌 alx-project-nexus
+# 📌 alx-project-nexus: Online Poll System Backend
 
 ## ProDev Backend Engineering — Learning Documentation Hub
 
 ## 📖 Overview
-**alx-project-nexus** is a documentation repository created as part of the **ProDev Backend Engineering program**.  
-Its purpose is to capture and showcase my key learnings, practical experience, challenges, and best practices gained throughout the program.
+**alx-project-nexus** is a documentation repository for my **ProDev Backend Engineering program** learnings.  
+This project focuses on building a **backend for an Online Poll System**, simulating a real-world voting application.  
 
-This repository serves as:
-- A personal knowledge base
-- A reference for backend engineering concepts
-- A collaboration bridge between Backend and Frontend learners
+The backend handles:
+- Poll creation and management
+- Voting functionality
+- Real-time result computation
+- API documentation for frontend integration  
+
+This repository serves as a personal knowledge base and a collaboration bridge between **Backend and Frontend learners**.
 
 ---
 
 ## 🧠 Key Learnings
 
-### 🔧 Technologies Covered
-- **Python** – Core backend programming and scripting  
-- **Django** – Web framework for building scalable backend systems  
-- **REST APIs** – Designing and consuming RESTful services  
-- **GraphQL** – Flexible querying and efficient data fetching  
-- **Docker** – Containerization of applications and services  
-- **CI/CD** – Automated testing, building, and deployment pipelines  
+### 🔧 Technologies Used
+- **Python & Django** – Backend development framework  
+- **PostgreSQL** – Relational database for poll and vote storage  
+- **Swagger** – API documentation for frontend consumption  
 
 ---
 
 ### 🏗 Backend Development Concepts
-- **Database Design**
-  - Relational database modeling
-  - Data normalization
-  - Query optimization
-
-- **Asynchronous Programming**
-  - Improving performance with async tasks
-  - Background jobs and concurrency concepts
-
-- **Caching Strategies**
-  - Redis-based caching
-  - Reducing database load
-  - Improving API response time
+- **CRUD Operations**
+  - Create, read, update, delete polls and poll options  
+- **Real-Time Data Handling**
+  - Efficient query design for vote counting  
+  - Preventing duplicate votes through validations  
+- **Database Efficiency**
+  - Optimized schema for frequent voting operations  
+  - Indexing for quick result computation  
 
 ---
 
 ## ⚔️ Challenges & Solutions
 
-### 🔹 Challenge: Performance Bottlenecks
+### 🔹 Challenge: Preventing Duplicate Votes
 **Solution:**  
-Implemented caching strategies and optimized database queries to reduce response time.
+Implemented validations at the database and API levels to ensure users cannot vote more than once per poll.
 
-### 🔹 Challenge: API Scalability
+### 🔹 Challenge: Real-Time Vote Counting
 **Solution:**  
-Used proper API design principles, pagination, and asynchronous processing.
+Optimized queries and used aggregation functions to calculate results efficiently without slowing down the system.
 
-### 🔹 Challenge: Environment Consistency
+### 🔹 Challenge: Clear API Documentation
 **Solution:**  
-Adopted Docker to ensure consistent development and deployment environments.
+Integrated Swagger to provide detailed endpoint documentation accessible at `/api/docs` for frontend use.
 
 ---
 
 ## ✅ Best Practices & Personal Takeaways
-- Write clean, readable, and maintainable code
-- Always validate and sanitize user input
-- Use environment variables for sensitive configuration
-- Implement proper logging and error handling
-- Design APIs with frontend collaboration in mind
-- Documentation is as important as code
+- Write clean, modular, and maintainable code  
+- Validate and sanitize all user inputs  
+- Use environment variables for sensitive configuration  
+- Include comprehensive logging and error handling  
+- Document APIs clearly for seamless frontend integration  
+
+---
+
+## 🏗 Key Features
+
+1. **Poll Management**
+   - Create polls with multiple options  
+   - Include metadata such as creation date and expiry  
+
+2. **Voting System**
+   - Cast votes securely  
+   - Validations prevent duplicate voting  
+
+3. **Result Computation**
+   - Real-time vote count calculation  
+   - Efficient queries to support scalability  
+
+4. **API Documentation**
+   - Swagger-based documentation hosted at `/api/docs`  
 
 ---
 
@@ -72,32 +85,23 @@ Adopted Docker to ensure consistent development and deployment environments.
 
 ### 👥 Collaborators
 - **ProDev Backend Learners**
-  - Knowledge sharing
-  - Study sessions
-  - Debugging support
-
+  - Knowledge sharing and debugging support  
 - **ProDev Frontend Learners**
-  - API contract discussions
-  - Endpoint integration
-  - Data structure alignment
+  - Integrated APIs for seamless frontend consumption  
 
----
-
-### 💬 Collaboration Channels
+### 💬 Collaboration Channel
 - **Discord:** `#ProDevProjectNexus`  
-  - Idea sharing  
-  - Q&A sessions  
-  - Project updates and announcements  
+  - Idea sharing, Q&A sessions, project updates  
 
 ---
 
 ## 🚀 ProDev Tip
-During the **first week of the program**, I focused on:
-- Communicating which project I was developing
-- Identifying Frontend learners working on similar projects
-- Aligning backend APIs early to ensure seamless integration
+During the first week:
+- Communicated the project focus: Online Poll System Backend  
+- Coordinated with Frontend learners for API integration  
+- Ensured API endpoints aligned with frontend requirements  
 
 ---
 
 ## 📂 Repository Purpose
-This repository will continue to evolve as I deepen my backend engineering skills and work on more advanced projects.
+This repository will continue to evolve as I refine backend skills and explore advanced concepts like caching, asynchronous tasks, and real-time updates.
